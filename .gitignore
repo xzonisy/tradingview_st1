@@ -21,6 +21,9 @@ env/
 *.log
 logs/
 
+# DRAI 持股資料（本地快照，不納入版控）
+data/drai/*.json
+
 .idea/
 .vscode/
 *.swp
